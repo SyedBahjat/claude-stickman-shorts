@@ -7,6 +7,7 @@ import { LastTrainP1, LT1_TOTAL } from "./stories/last-train/LastTrainP1";
 import { LastTrainP2B, LT2B_TOTAL } from "./stories/last-train/LastTrainP2B";
 import { LastTrainP3A, LT3A_TOTAL } from "./stories/last-train/LastTrainP3A";
 import { LastTrainP3B, LT3B_TOTAL } from "./stories/last-train/LastTrainP3B";
+import { NightShiftP1, NS1_TOTAL } from "./stories/nightshift/NightShiftP1";
 
 /** Every episode is a 1080x1920 (9:16) composition at 30 fps. Add new episodes here. */
 const SHORT = { fps: 30, width: 1080, height: 1920 } as const;
@@ -19,6 +20,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LastTrain-P3B" component={LastTrainP3B} durationInFrames={LT3B_TOTAL} {...SHORT} />
     <Composition id="FreshCo-P1" component={FreshCoP1} durationInFrames={FC1_TOTAL} {...SHORT} />
     <Composition id="FreshCo-P2B" component={FreshCoP2B} durationInFrames={FC2B_TOTAL} {...SHORT} />
+    <Composition id="NightShift-P1" component={NightShiftP1} durationInFrames={NS1_TOTAL} {...SHORT} />
     {/* Format-agnostic starter: --props='{"format":"horizontal"}' or "square" */}
     <Composition id="Starter" component={Starter} durationInFrames={STARTER_TOTAL} fps={30} width={1080} height={1920} defaultProps={{ format: "vertical" as const }} calculateMetadata={starterMetadata} />
     <Still id="Banner" component={Banner} width={1280} height={640} />

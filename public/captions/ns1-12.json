@@ -1,0 +1,81 @@
+[
+  {
+    "text": "So",
+    "startMs": 0,
+    "endMs": 251,
+    "timestampMs": 125,
+    "confidence": null
+  },
+  {
+    "text": " —",
+    "startMs": 251,
+    "endMs": 501,
+    "timestampMs": 376,
+    "confidence": null
+  },
+  {
+    "text": " A,",
+    "startMs": 763,
+    "endMs": 1075,
+    "timestampMs": 919,
+    "confidence": null
+  },
+  {
+    "text": " open",
+    "startMs": 1310,
+    "endMs": 1696,
+    "timestampMs": 1503,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 1696,
+    "endMs": 1889,
+    "timestampMs": 1793,
+    "confidence": null
+  },
+  {
+    "text": " door.",
+    "startMs": 1889,
+    "endMs": 2082,
+    "timestampMs": 1986,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Or",
+    "startMs": 3057,
+    "endMs": 3303,
+    "timestampMs": 3180,
+    "confidence": null
+  },
+  {
+    "text": " B,",
+    "startMs": 3303,
+    "endMs": 3549,
+    "timestampMs": 3426,
+    "confidence": null
+  },
+  {
+    "text": " let",
+    "startMs": 3782,
+    "endMs": 4062,
+    "timestampMs": 3922,
+    "confidence": null
+  },
+  {
+    "text": " him",
+    "startMs": 4062,
+    "endMs": 4342,
+    "timestampMs": 4202,
+    "confidence": null
+  },
+  {
+    "text": " bleed.",
+    "startMs": 4342,
+    "endMs": 4622,
+    "timestampMs": 4482,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

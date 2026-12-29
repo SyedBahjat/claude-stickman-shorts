@@ -1,0 +1,25 @@
+[
+  {
+    "text": "He",
+    "startMs": 0,
+    "endMs": 379,
+    "timestampMs": 190,
+    "confidence": null
+  },
+  {
+    "text": " knocks.",
+    "startMs": 379,
+    "endMs": 759,
+    "timestampMs": 569,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Twice.",
+    "startMs": 1706,
+    "endMs": 2368,
+    "timestampMs": 2037,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

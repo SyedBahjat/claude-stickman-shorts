@@ -1,0 +1,88 @@
+[
+  {
+    "text": "It's",
+    "startMs": 0,
+    "endMs": 326,
+    "timestampMs": 163,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 326,
+    "endMs": 653,
+    "timestampMs": 490,
+    "confidence": null
+  },
+  {
+    "text": " first",
+    "startMs": 653,
+    "endMs": 979,
+    "timestampMs": 816,
+    "confidence": null
+  },
+  {
+    "text": " night",
+    "startMs": 979,
+    "endMs": 1305,
+    "timestampMs": 1142,
+    "confidence": null
+  },
+  {
+    "text": " shift",
+    "startMs": 1305,
+    "endMs": 1632,
+    "timestampMs": 1469,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 1632,
+    "endMs": 1958,
+    "timestampMs": 1795,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 1958,
+    "endMs": 2285,
+    "timestampMs": 2121,
+    "confidence": null
+  },
+  {
+    "text": " Route",
+    "startMs": 2285,
+    "endMs": 2611,
+    "timestampMs": 2448,
+    "confidence": null
+  },
+  {
+    "text": " 9",
+    "startMs": 3577,
+    "endMs": 3881,
+    "timestampMs": 3729,
+    "confidence": null
+  },
+  {
+    "text": " station.",
+    "startMs": 3881,
+    "endMs": 4487,
+    "timestampMs": 4184,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " 2:47",
+    "startMs": 4487,
+    "endMs": 4791,
+    "timestampMs": 4639,
+    "confidence": null
+  },
+  {
+    "text": " AM.",
+    "startMs": 4791,
+    "endMs": 5094,
+    "timestampMs": 4942,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

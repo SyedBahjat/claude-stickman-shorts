@@ -1,0 +1,96 @@
+[
+  {
+    "text": "Rule",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " one",
+    "startMs": 320,
+    "endMs": 639,
+    "timestampMs": 480,
+    "confidence": null
+  },
+  {
+    "text": " says",
+    "startMs": 639,
+    "endMs": 959,
+    "timestampMs": 799,
+    "confidence": null
+  },
+  {
+    "text": " don't.",
+    "startMs": 959,
+    "endMs": 1279,
+    "timestampMs": 1119,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " But",
+    "startMs": 2223,
+    "endMs": 2455,
+    "timestampMs": 2339,
+    "confidence": null
+  },
+  {
+    "text": " he's",
+    "startMs": 2455,
+    "endMs": 2687,
+    "timestampMs": 2571,
+    "confidence": null
+  },
+  {
+    "text": " crying.",
+    "startMs": 2687,
+    "endMs": 2918,
+    "timestampMs": 2802,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " And",
+    "startMs": 2918,
+    "endMs": 3150,
+    "timestampMs": 3034,
+    "confidence": null
+  },
+  {
+    "text": " something's",
+    "startMs": 4076,
+    "endMs": 4735,
+    "timestampMs": 4405,
+    "confidence": null
+  },
+  {
+    "text": " moving",
+    "startMs": 4735,
+    "endMs": 5175,
+    "timestampMs": 4955,
+    "confidence": null
+  },
+  {
+    "text": " between",
+    "startMs": 5175,
+    "endMs": 5614,
+    "timestampMs": 5395,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 5614,
+    "endMs": 5834,
+    "timestampMs": 5724,
+    "confidence": null
+  },
+  {
+    "text": " pumps.",
+    "startMs": 5834,
+    "endMs": 6054,
+    "timestampMs": 5944,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

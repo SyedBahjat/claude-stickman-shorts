@@ -1,0 +1,31 @@
+[
+  {
+    "text": "Follow",
+    "startMs": 0,
+    "endMs": 530,
+    "timestampMs": 265,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 530,
+    "endMs": 795,
+    "timestampMs": 663,
+    "confidence": null
+  },
+  {
+    "text": " part",
+    "startMs": 795,
+    "endMs": 1060,
+    "timestampMs": 928,
+    "confidence": null
+  },
+  {
+    "text": " two.",
+    "startMs": 1060,
+    "endMs": 1325,
+    "timestampMs": 1193,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "text": "You're",
+    "startMs": 0,
+    "endMs": 205,
+    "timestampMs": 103,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 205,
+    "endMs": 410,
+    "timestampMs": 308,
+    "confidence": null
+  },
+  {
+    "text": " reading",
+    "startMs": 410,
+    "endMs": 820,
+    "timestampMs": 615,
+    "confidence": null
+  },
+  {
+    "text": " when",
+    "startMs": 820,
+    "endMs": 1025,
+    "timestampMs": 923,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 1025,
+    "endMs": 1230,
+    "timestampMs": 1128,
+    "confidence": null
+  },
+  {
+    "text": " lights",
+    "startMs": 1230,
+    "endMs": 1435,
+    "timestampMs": 1333,
+    "confidence": null
+  },
+  {
+    "text": " flicker.",
+    "startMs": 1435,
+    "endMs": 1845,
+    "timestampMs": 1640,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " And",
+    "startMs": 2851,
+    "endMs": 3118,
+    "timestampMs": 2985,
+    "confidence": null
+  },
+  {
+    "text": " he's",
+    "startMs": 3118,
+    "endMs": 3386,
+    "timestampMs": 3252,
+    "confidence": null
+  },
+  {
+    "text": " there.",
+    "startMs": 3386,
+    "endMs": 3653,
+    "timestampMs": 3519,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

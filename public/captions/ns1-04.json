@@ -1,0 +1,109 @@
+[
+  {
+    "text": "Rule",
+    "startMs": 0,
+    "endMs": 328,
+    "timestampMs": 164,
+    "confidence": null
+  },
+  {
+    "text": " one:",
+    "startMs": 328,
+    "endMs": 655,
+    "timestampMs": 491,
+    "confidence": null
+  },
+  {
+    "text": " anybody",
+    "startMs": 788,
+    "endMs": 1622,
+    "timestampMs": 1205,
+    "confidence": null
+  },
+  {
+    "text": " knocks",
+    "startMs": 1622,
+    "endMs": 1831,
+    "timestampMs": 1727,
+    "confidence": null
+  },
+  {
+    "text": " twice,",
+    "startMs": 1831,
+    "endMs": 2040,
+    "timestampMs": 1935,
+    "confidence": null
+  },
+  {
+    "text": " don't",
+    "startMs": 2276,
+    "endMs": 2462,
+    "timestampMs": 2369,
+    "confidence": null
+  },
+  {
+    "text": " open",
+    "startMs": 2462,
+    "endMs": 2834,
+    "timestampMs": 2648,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 2834,
+    "endMs": 3021,
+    "timestampMs": 2927,
+    "confidence": null
+  },
+  {
+    "text": " door.",
+    "startMs": 3021,
+    "endMs": 3207,
+    "timestampMs": 3114,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Doesn't",
+    "startMs": 4211,
+    "endMs": 4430,
+    "timestampMs": 4321,
+    "confidence": null
+  },
+  {
+    "text": " matter",
+    "startMs": 4430,
+    "endMs": 4869,
+    "timestampMs": 4649,
+    "confidence": null
+  },
+  {
+    "text": " what",
+    "startMs": 4869,
+    "endMs": 5088,
+    "timestampMs": 4978,
+    "confidence": null
+  },
+  {
+    "text": " they",
+    "startMs": 5088,
+    "endMs": 5307,
+    "timestampMs": 5198,
+    "confidence": null
+  },
+  {
+    "text": " look",
+    "startMs": 5307,
+    "endMs": 5527,
+    "timestampMs": 5417,
+    "confidence": null
+  },
+  {
+    "text": " like.",
+    "startMs": 5527,
+    "endMs": 5746,
+    "timestampMs": 5636,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

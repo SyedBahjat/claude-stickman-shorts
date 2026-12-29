@@ -1,0 +1,89 @@
+[
+  {
+    "text": "Rule",
+    "startMs": 0,
+    "endMs": 221,
+    "timestampMs": 110,
+    "confidence": null
+  },
+  {
+    "text": " three's",
+    "startMs": 221,
+    "endMs": 442,
+    "timestampMs": 331,
+    "confidence": null
+  },
+  {
+    "text": " scratched",
+    "startMs": 442,
+    "endMs": 884,
+    "timestampMs": 663,
+    "confidence": null
+  },
+  {
+    "text": " out",
+    "startMs": 884,
+    "endMs": 1105,
+    "timestampMs": 994,
+    "confidence": null
+  },
+  {
+    "text": " completely.",
+    "startMs": 1105,
+    "endMs": 1989,
+    "timestampMs": 1547,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Except",
+    "startMs": 2987,
+    "endMs": 3513,
+    "timestampMs": 3250,
+    "confidence": null
+  },
+  {
+    "text": " one",
+    "startMs": 3513,
+    "endMs": 3777,
+    "timestampMs": 3645,
+    "confidence": null
+  },
+  {
+    "text": " word",
+    "startMs": 3777,
+    "endMs": 4040,
+    "timestampMs": 3908,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 4040,
+    "endMs": 4303,
+    "timestampMs": 4172,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 4303,
+    "endMs": 4566,
+    "timestampMs": 4435,
+    "confidence": null
+  },
+  {
+    "text": " bottom.",
+    "startMs": 5472,
+    "endMs": 5937,
+    "timestampMs": 5705,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Hands.",
+    "startMs": 5937,
+    "endMs": 6169,
+    "timestampMs": 6053,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

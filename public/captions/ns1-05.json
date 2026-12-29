@@ -1,0 +1,88 @@
+[
+  {
+    "text": "Rule",
+    "startMs": 0,
+    "endMs": 181,
+    "timestampMs": 91,
+    "confidence": null
+  },
+  {
+    "text": " two:",
+    "startMs": 181,
+    "endMs": 363,
+    "timestampMs": 272,
+    "confidence": null
+  },
+  {
+    "text": " count",
+    "startMs": 363,
+    "endMs": 544,
+    "timestampMs": 454,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 544,
+    "endMs": 726,
+    "timestampMs": 635,
+    "confidence": null
+  },
+  {
+    "text": " pumps",
+    "startMs": 1038,
+    "endMs": 1229,
+    "timestampMs": 1133,
+    "confidence": null
+  },
+  {
+    "text": " every",
+    "startMs": 1229,
+    "endMs": 1801,
+    "timestampMs": 1515,
+    "confidence": null
+  },
+  {
+    "text": " hour.",
+    "startMs": 1801,
+    "endMs": 1992,
+    "timestampMs": 1897,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " There's",
+    "startMs": 1992,
+    "endMs": 2374,
+    "timestampMs": 2183,
+    "confidence": null
+  },
+  {
+    "text": " supposed",
+    "startMs": 3380,
+    "endMs": 4034,
+    "timestampMs": 3707,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 4034,
+    "endMs": 4252,
+    "timestampMs": 4143,
+    "confidence": null
+  },
+  {
+    "text": " be",
+    "startMs": 4252,
+    "endMs": 4470,
+    "timestampMs": 4361,
+    "confidence": null
+  },
+  {
+    "text": " four.",
+    "startMs": 4470,
+    "endMs": 4688,
+    "timestampMs": 4579,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

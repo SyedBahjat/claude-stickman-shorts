@@ -1,0 +1,75 @@
+[
+  {
+    "text": "Yellow",
+    "startMs": 0,
+    "endMs": 458,
+    "timestampMs": 229,
+    "confidence": null
+  },
+  {
+    "text": " jacket.",
+    "startMs": 458,
+    "endMs": 915,
+    "timestampMs": 686,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Shoulder's",
+    "startMs": 1884,
+    "endMs": 2383,
+    "timestampMs": 2134,
+    "confidence": null
+  },
+  {
+    "text": " bleeding.",
+    "startMs": 2383,
+    "endMs": 2882,
+    "timestampMs": 2633,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Staring",
+    "startMs": 3828,
+    "endMs": 4275,
+    "timestampMs": 4052,
+    "confidence": null
+  },
+  {
+    "text": " through",
+    "startMs": 4275,
+    "endMs": 4499,
+    "timestampMs": 4387,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 4499,
+    "endMs": 4723,
+    "timestampMs": 4611,
+    "confidence": null
+  },
+  {
+    "text": " glass",
+    "startMs": 4723,
+    "endMs": 4947,
+    "timestampMs": 4835,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 4947,
+    "endMs": 5170,
+    "timestampMs": 5058,
+    "confidence": null
+  },
+  {
+    "text": " you.",
+    "startMs": 5170,
+    "endMs": 5394,
+    "timestampMs": 5282,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

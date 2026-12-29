@@ -1,0 +1,75 @@
+[
+  {
+    "text": "Please",
+    "startMs": 0,
+    "endMs": 212,
+    "timestampMs": 106,
+    "confidence": null
+  },
+  {
+    "text": " —",
+    "startMs": 212,
+    "endMs": 424,
+    "timestampMs": 318,
+    "confidence": null
+  },
+  {
+    "text": " open",
+    "startMs": 565,
+    "endMs": 913,
+    "timestampMs": 739,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 913,
+    "endMs": 1087,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " door.",
+    "startMs": 1087,
+    "endMs": 1261,
+    "timestampMs": 1174,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " It's",
+    "startMs": 1748,
+    "endMs": 1930,
+    "timestampMs": 1839,
+    "confidence": null
+  },
+  {
+    "text": " out",
+    "startMs": 1930,
+    "endMs": 2113,
+    "timestampMs": 2021,
+    "confidence": null
+  },
+  {
+    "text": " here.",
+    "startMs": 2113,
+    "endMs": 2295,
+    "timestampMs": 2204,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " With",
+    "startMs": 2782,
+    "endMs": 3006,
+    "timestampMs": 2894,
+    "confidence": null
+  },
+  {
+    "text": " me.",
+    "startMs": 3006,
+    "endMs": 3230,
+    "timestampMs": 3118,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

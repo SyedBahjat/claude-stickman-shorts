@@ -1,0 +1,89 @@
+[
+  {
+    "text": "Rules",
+    "startMs": 0,
+    "endMs": 474,
+    "timestampMs": 237,
+    "confidence": null
+  },
+  {
+    "text": " for",
+    "startMs": 474,
+    "endMs": 711,
+    "timestampMs": 592,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 711,
+    "endMs": 948,
+    "timestampMs": 829,
+    "confidence": null
+  },
+  {
+    "text": " night",
+    "startMs": 948,
+    "endMs": 1185,
+    "timestampMs": 1066,
+    "confidence": null
+  },
+  {
+    "text": " clerk.",
+    "startMs": 1185,
+    "endMs": 1422,
+    "timestampMs": 1303,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " The",
+    "startMs": 2372,
+    "endMs": 2568,
+    "timestampMs": 2470,
+    "confidence": null
+  },
+  {
+    "text": " handwriting's",
+    "startMs": 2568,
+    "endMs": 3157,
+    "timestampMs": 2863,
+    "confidence": null
+  },
+  {
+    "text": " scratched",
+    "startMs": 3157,
+    "endMs": 3549,
+    "timestampMs": 3353,
+    "confidence": null
+  },
+  {
+    "text": " over.",
+    "startMs": 3549,
+    "endMs": 3941,
+    "timestampMs": 3745,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Again",
+    "startMs": 4944,
+    "endMs": 5365,
+    "timestampMs": 5154,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 5365,
+    "endMs": 5576,
+    "timestampMs": 5470,
+    "confidence": null
+  },
+  {
+    "text": " again.",
+    "startMs": 5576,
+    "endMs": 5997,
+    "timestampMs": 5786,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

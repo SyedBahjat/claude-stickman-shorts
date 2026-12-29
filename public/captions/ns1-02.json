@@ -1,0 +1,88 @@
+[
+  {
+    "text": "You're",
+    "startMs": 0,
+    "endMs": 179,
+    "timestampMs": 89,
+    "confidence": null
+  },
+  {
+    "text": " counting",
+    "startMs": 179,
+    "endMs": 536,
+    "timestampMs": 357,
+    "confidence": null
+  },
+  {
+    "text": " cartons",
+    "startMs": 536,
+    "endMs": 894,
+    "timestampMs": 715,
+    "confidence": null
+  },
+  {
+    "text": " when",
+    "startMs": 894,
+    "endMs": 1072,
+    "timestampMs": 983,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 1072,
+    "endMs": 1251,
+    "timestampMs": 1162,
+    "confidence": null
+  },
+  {
+    "text": " find",
+    "startMs": 1251,
+    "endMs": 1430,
+    "timestampMs": 1340,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 1430,
+    "endMs": 1609,
+    "timestampMs": 1519,
+    "confidence": null
+  },
+  {
+    "text": " list.",
+    "startMs": 1609,
+    "endMs": 1787,
+    "timestampMs": 1698,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Taped",
+    "startMs": 1787,
+    "endMs": 2145,
+    "timestampMs": 1966,
+    "confidence": null
+  },
+  {
+    "text": " under",
+    "startMs": 3105,
+    "endMs": 3509,
+    "timestampMs": 3307,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 3509,
+    "endMs": 3712,
+    "timestampMs": 3610,
+    "confidence": null
+  },
+  {
+    "text": " register.",
+    "startMs": 3712,
+    "endMs": 4318,
+    "timestampMs": 4015,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]
